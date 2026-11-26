@@ -1,0 +1,2352 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="العيادة السنية التخصصية | ابتسامتي لطب الأسنان (My Smile Dental Clinic) — الدكتور محمد أحمد الداغر والدكتورة هبة عبد الهادي العلي — أشرفية صحنايا، دمشق، سوريا. الدوام: السبت - الخميس من 12:00 ظهراً حتى 10:00 مساءً." />
+  <title>العيادة السنية التخصصية | ابتسامتي لطب الأسنان - My Smile Dental Clinic</title>
+
+  <style>
+    /* =========================================================================
+       1. DESIGN TOKENS & RESET (Zero External Dependencies - Ultra-Fast in Syria)
+       ========================================================================= */
+    :root {
+      --cyan: #0891B2;
+      --cyan-dark: #0E7490;
+      --teal: #0D9488;
+      --teal-dark: #0F766E;
+      --teal-darker: #115E59;
+      --teal-soft: #F0FDFA;
+      --cyan-soft: #ECFEFF;
+      --border-teal: #CCFBF1;
+      --whatsapp: #16A34A;
+      --whatsapp-hover: #15803D;
+      --facebook: #1877F2;
+      --bg-page: #F2FBF9;
+      --bg-card: #FFFFFF;
+      --text-main: #0F172A;
+      --text-muted: #475569;
+      --text-light: #64748B;
+      --border-subtle: #E2E8F0;
+      --danger: #E11D48;
+      --danger-soft: #FFF1F2;
+      --amber-soft: #FFFBEB;
+      --amber-text: #B45309;
+      --radius-xl: 22px;
+      --radius-lg: 16px;
+      --radius-md: 12px;
+      --shadow-sm: 0 2px 10px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 12px 28px rgba(8, 145, 178, 0.14);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, 'Segoe UI', Tahoma, Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    button, input, textarea {
+      font-family: inherit;
+    }
+
+    /* =========================================================================
+       2. LAYOUT CONTAINER & SECTION HEADINGS
+       ========================================================================= */
+    .container {
+      width: 100%;
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+
+    main.container {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+      padding-top: 18px;
+      padding-bottom: 42px;
+    }
+
+    .section-heading {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--teal-darker);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-heading-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--cyan-soft), var(--border-teal));
+      color: var(--cyan-dark);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    /* =========================================================================
+       3. HERO HEADER CARD
+       ========================================================================= */
+    .hero-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-xl);
+      border: 1px solid var(--border-teal);
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+    }
+
+    .hero-banner {
+      background: linear-gradient(135deg, var(--cyan) 0%, var(--teal) 100%);
+      color: #FFFFFF;
+      padding: 26px 20px 24px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-banner::before {
+      content: "";
+      position: absolute;
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.08);
+      bottom: -95px;
+      left: -65px;
+      pointer-events: none;
+    }
+
+    .hero-banner::after {
+      content: "";
+      position: absolute;
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.07);
+      top: -50px;
+      right: -30px;
+      pointer-events: none;
+    }
+
+    .hero-top-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .logo-wrap {
+      width: 76px;
+      height: 76px;
+      background: #FFFFFF;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.18);
+    }
+
+    .logo-wrap svg {
+      width: 64px;
+      height: 64px;
+    }
+
+    .hero-titles {
+      min-width: 0;
+    }
+
+    .main-clinic-title {
+      font-size: 1.42rem;
+      font-weight: 800;
+      line-height: 1.3;
+    }
+
+    .brand-subtitle {
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: #E0F2FE;
+      margin-top: 3px;
+    }
+
+    .brand-tagline {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #CCFBF1;
+      margin-top: 3px;
+      opacity: 0.95;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #FFFFFF;
+      transition: background-color 0.15s ease, transform 0.15s ease;
+    }
+
+    a.badge:hover {
+      background: rgba(255, 255, 255, 0.26);
+      transform: translateY(-1px);
+    }
+
+    .hero-quick-actions {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      padding: 16px 20px;
+      background: #FFFFFF;
+    }
+
+    .btn-action {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 11px 14px;
+      border-radius: var(--radius-md);
+      font-weight: 700;
+      font-size: 0.92rem;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .btn-action:active {
+      transform: scale(0.98);
+    }
+
+    .btn-call {
+      background: linear-gradient(135deg, var(--cyan), var(--teal));
+      color: #FFFFFF;
+      box-shadow: 0 4px 12px rgba(8, 145, 178, 0.2);
+    }
+
+    .btn-call:hover {
+      background: linear-gradient(135deg, var(--cyan-dark), var(--teal-dark));
+    }
+
+    .btn-wa {
+      background: var(--whatsapp);
+      color: #FFFFFF;
+      box-shadow: 0 4px 12px rgba(22, 163, 74, 0.2);
+    }
+
+    .btn-wa:hover {
+      background: var(--whatsapp-hover);
+    }
+
+    .btn-map-outline {
+      background: var(--cyan-soft);
+      color: var(--teal-darker);
+      border: 1.5px solid var(--border-teal);
+    }
+
+    .btn-map-outline:hover {
+      background: var(--border-teal);
+    }
+
+    /* =========================================================================
+       4. DOCTORS SECTION (الكادر الطبي)
+       ========================================================================= */
+    .doctors-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .doctor-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-teal);
+      box-shadow: var(--shadow-sm);
+      padding: 18px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .doctor-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 5px;
+      height: 100%;
+      background: linear-gradient(180deg, var(--cyan), var(--teal));
+    }
+
+    .doctor-avatar {
+      width: 56px;
+      height: 56px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, var(--cyan-soft), var(--teal-soft));
+      border: 1px solid var(--border-teal);
+      color: var(--cyan);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .doctor-name {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .doctor-role {
+      font-size: 0.85rem;
+      color: var(--teal-dark);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    /* =========================================================================
+       5. BOOKING STEP CARDS (5-Step Patient Flow)
+       ========================================================================= */
+    .booking-wrapper {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .step-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-xl);
+      border: 1px solid var(--border-teal);
+      box-shadow: var(--shadow-sm);
+      padding: 20px;
+    }
+
+    .step-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .step-num {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--cyan), var(--teal));
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 0.95rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 4px 10px rgba(8, 145, 178, 0.22);
+    }
+
+    .step-title {
+      font-size: 1.06rem;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .step-subtitle {
+      font-size: 0.82rem;
+      color: var(--text-light);
+    }
+
+    /* Step 1: Doctor Radio Cards */
+    .doctor-select-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    .radio-card {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 16px;
+      min-height: 58px;
+      border-radius: var(--radius-md);
+      border: 2px solid var(--border-subtle);
+      background: #FFFFFF;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .radio-card:hover {
+      border-color: var(--cyan);
+      background: var(--cyan-soft);
+    }
+
+    .radio-card.selected {
+      border-color: var(--teal);
+      background: var(--teal-soft);
+      box-shadow: 0 4px 12px rgba(13, 148, 136, 0.12);
+    }
+
+    .radio-card input[type="radio"] {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .radio-dot {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      border: 2px solid #CBD5E1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .radio-card.selected .radio-dot {
+      border-color: var(--teal);
+      background: var(--teal);
+    }
+
+    .radio-card.selected .radio-dot::after {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #FFFFFF;
+    }
+
+    .radio-label-main {
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .radio-label-sub {
+      font-size: 0.78rem;
+      color: var(--text-light);
+    }
+
+    /* Step 2: Services Grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    .service-btn {
+      width: 100%;
+      min-height: 56px;
+      text-align: right;
+      background: #FFFFFF;
+      border: 2px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .service-btn:hover {
+      border-color: var(--cyan);
+      background: var(--cyan-soft);
+    }
+
+    .service-btn.selected {
+      border-color: var(--teal);
+      background: var(--teal-soft);
+      box-shadow: 0 4px 12px rgba(13, 148, 136, 0.12);
+    }
+
+    .service-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: var(--teal-soft);
+      color: var(--cyan-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      flex-shrink: 0;
+    }
+
+    .service-btn.selected .service-icon {
+      background: linear-gradient(135deg, var(--cyan), var(--teal));
+      color: #FFFFFF;
+    }
+
+    .service-name {
+      flex: 1;
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text-main);
+      line-height: 1.35;
+    }
+
+    .service-check {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 2px solid #CBD5E1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 0.75rem;
+      color: #FFFFFF;
+    }
+
+    .service-btn.selected .service-check {
+      background: var(--teal);
+      border-color: var(--teal);
+    }
+
+    /* Step 3: Horizontal Date Strip */
+    .date-strip {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      padding-bottom: 10px;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .date-strip::-webkit-scrollbar {
+      height: 6px;
+    }
+
+    .date-strip::-webkit-scrollbar-thumb {
+      background: var(--border-teal);
+      border-radius: 999px;
+    }
+
+    .date-btn {
+      scroll-snap-align: start;
+      flex: 0 0 92px;
+      padding: 12px 8px;
+      border-radius: var(--radius-md);
+      border: 2px solid var(--border-subtle);
+      background: #FFFFFF;
+      color: var(--text-main);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .date-btn:hover:not(:disabled) {
+      border-color: var(--cyan);
+      background: var(--cyan-soft);
+    }
+
+    .date-btn.selected {
+      background: linear-gradient(135deg, var(--cyan), var(--teal));
+      border-color: var(--teal);
+      color: #FFFFFF;
+      box-shadow: 0 6px 14px rgba(8, 145, 178, 0.24);
+    }
+
+    .date-btn:disabled {
+      background: #F1F5F9;
+      border-color: #E2E8F0;
+      color: #94A3B8;
+      cursor: not-allowed;
+    }
+
+    .date-day {
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    .date-num {
+      font-size: 1.25rem;
+      font-weight: 800;
+      line-height: 1.2;
+    }
+
+    .date-month {
+      font-size: 0.74rem;
+      opacity: 0.92;
+    }
+
+    .closed-pill {
+      margin-top: 3px;
+      font-size: 0.68rem;
+      font-weight: 700;
+      padding: 1px 8px;
+      border-radius: 999px;
+      background: var(--danger-soft);
+      color: var(--danger);
+    }
+
+    /* Step 4: Time Slots Grouped by Shift */
+    .time-group {
+      margin-bottom: 16px;
+    }
+
+    .time-group:last-child {
+      margin-bottom: 0;
+    }
+
+    .time-group-label {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-size: 0.86rem;
+      font-weight: 800;
+      color: var(--teal-darker);
+      margin-bottom: 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px dashed var(--border-teal);
+    }
+
+    .time-group-range {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--text-light);
+    }
+
+    .time-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .time-btn {
+      min-height: 46px;
+      padding: 9px 6px;
+      border-radius: var(--radius-md);
+      border: 2px solid var(--border-subtle);
+      background: #FFFFFF;
+      color: var(--text-main);
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+    }
+
+    .time-btn:hover:not(:disabled) {
+      border-color: var(--cyan);
+      background: var(--cyan-soft);
+    }
+
+    .time-btn.selected {
+      background: linear-gradient(135deg, var(--cyan), var(--teal));
+      border-color: var(--teal);
+      color: #FFFFFF;
+      box-shadow: 0 4px 10px rgba(8, 145, 178, 0.22);
+    }
+
+    .time-btn:disabled {
+      background: #F1F5F9;
+      border-color: #E2E8F0;
+      color: #94A3B8;
+      cursor: not-allowed;
+    }
+
+    .time-btn-sub {
+      font-size: 0.66rem;
+      font-weight: 700;
+      color: #94A3B8;
+    }
+
+    .today-ended-notice {
+      display: none;
+      margin-bottom: 14px;
+      padding: 11px 14px;
+      border-radius: var(--radius-md);
+      background: var(--amber-soft);
+      border: 1px solid #FDE68A;
+      color: var(--amber-text);
+      font-size: 0.84rem;
+      font-weight: 700;
+    }
+
+    .today-ended-notice.visible {
+      display: block;
+    }
+
+    /* Step 5: Patient Details & Live Summary */
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 6px;
+    }
+
+    .req {
+      color: var(--danger);
+    }
+
+    .form-control {
+      width: 100%;
+      min-height: 46px;
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
+      border: 1.5px solid #CBD5E1;
+      background: #F8FAFC;
+      color: var(--text-main);
+      font-size: 0.95rem;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+      outline: none;
+    }
+
+    .form-control:focus {
+      background: #FFFFFF;
+      border-color: var(--cyan);
+      box-shadow: 0 0 0 3px rgba(8, 145, 178, 0.15);
+    }
+
+    textarea.form-control {
+      resize: vertical;
+      min-height: 82px;
+    }
+
+    .live-summary {
+      margin-top: 16px;
+      padding: 14px 16px;
+      border-radius: var(--radius-md);
+      background: var(--teal-soft);
+      border: 1px solid var(--border-teal);
+      font-size: 0.88rem;
+      color: var(--teal-darker);
+      line-height: 1.75;
+    }
+
+    .live-summary strong {
+      color: var(--text-main);
+    }
+
+    .error-banner {
+      display: none;
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
+      background: var(--danger-soft);
+      border: 1px solid #FECDD3;
+      color: var(--danger);
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+
+    .error-banner.visible {
+      display: block;
+    }
+
+    .btn-submit {
+      width: 100%;
+      margin-top: 16px;
+      min-height: 54px;
+      padding: 14px 20px;
+      border: none;
+      border-radius: var(--radius-md);
+      background: var(--whatsapp);
+      color: #FFFFFF;
+      font-size: 1.02rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(22, 163, 74, 0.26);
+      transition: background-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .btn-submit:hover {
+      background: var(--whatsapp-hover);
+    }
+
+    .btn-submit:active {
+      transform: scale(0.99);
+    }
+
+    /* =========================================================================
+       6. DEDICATED LOCATION & CONTACT SECTION (Custom Lightweight SVG Map)
+       ========================================================================= */
+    .location-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-xl);
+      border: 1px solid var(--border-teal);
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+    }
+
+    .map-visual-wrap {
+      position: relative;
+      display: block;
+      background: linear-gradient(135deg, #E0F2FE 0%, #CCFBF1 100%);
+      height: 220px;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border-teal);
+    }
+
+    .map-svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    @keyframes pinPulse {
+      0% { transform: scale(0.8); opacity: 0.85; }
+      70% { transform: scale(1.9); opacity: 0; }
+      100% { transform: scale(1.9); opacity: 0; }
+    }
+
+    .pin-overlay {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      text-align: center;
+      pointer-events: none;
+    }
+
+    .pin-beacon {
+      position: relative;
+      width: 56px;
+      height: 56px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 10px;
+    }
+
+    .pin-ring {
+      position: absolute;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: rgba(8, 145, 178, 0.35);
+      animation: pinPulse 2.2s infinite ease-out;
+    }
+
+    .pin-circle {
+      position: relative;
+      z-index: 2;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--cyan), var(--teal));
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 20px rgba(8, 145, 178, 0.38);
+      border: 3px solid #FFFFFF;
+    }
+
+    .map-label-pill {
+      background: rgba(255, 255, 255, 0.96);
+      border: 1px solid var(--border-teal);
+      border-radius: 14px;
+      padding: 8px 16px;
+      box-shadow: 0 6px 18px rgba(15, 23, 42, 0.1);
+    }
+
+    .map-label-title {
+      font-size: 0.94rem;
+      font-weight: 800;
+      color: var(--teal-darker);
+    }
+
+    .map-label-sub {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .location-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .btn-google-maps {
+      width: 100%;
+      min-height: 50px;
+      padding: 13px 18px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, var(--cyan), var(--teal));
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 0.95rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      box-shadow: 0 6px 16px rgba(8, 145, 178, 0.24);
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn-google-maps:hover {
+      opacity: 0.94;
+    }
+
+    .btn-google-maps:active {
+      transform: scale(0.98);
+    }
+
+    /* Dedicated Working Hours Info Block */
+    .hours-info-block {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 16px;
+      border-radius: var(--radius-md);
+      background: var(--teal-soft);
+      border: 1px solid var(--border-teal);
+    }
+
+    .hours-icon-box {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: #FFFFFF;
+      border: 1px solid var(--border-teal);
+      color: var(--cyan-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .hours-info-title {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text-light);
+    }
+
+    .hours-info-value {
+      font-size: 0.92rem;
+      font-weight: 800;
+      color: var(--teal-darker);
+      margin-top: 1px;
+    }
+
+    .copy-actions-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    .copy-card-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      width: 100%;
+      min-height: 54px;
+      padding: 11px 14px;
+      border-radius: var(--radius-md);
+      border: 1.5px solid var(--border-subtle);
+      background: #F8FAFC;
+      color: var(--text-main);
+      cursor: pointer;
+      text-align: right;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .copy-card-btn:hover {
+      border-color: var(--cyan);
+      background: var(--cyan-soft);
+    }
+
+    .copy-card-info {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .copy-card-label {
+      font-size: 0.74rem;
+      color: var(--text-light);
+      font-weight: 600;
+    }
+
+    .copy-card-value {
+      font-size: 0.9rem;
+      font-weight: 800;
+      color: var(--text-main);
+      word-break: break-word;
+    }
+
+    .copy-badge {
+      padding: 5px 10px;
+      border-radius: 8px;
+      background: #FFFFFF;
+      border: 1px solid var(--border-teal);
+      color: var(--cyan-dark);
+      font-size: 0.76rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      flex-shrink: 0;
+    }
+
+    .contact-social-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      padding-top: 6px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .social-tile {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 14px;
+      min-height: 54px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-subtle);
+      background: #FFFFFF;
+      transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .social-tile:hover {
+      transform: translateY(-1px);
+      border-color: var(--cyan);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .social-icon-box {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .bg-call { background: var(--cyan); }
+    .bg-wa { background: var(--whatsapp); }
+    .bg-fb { background: var(--facebook); }
+    .bg-ig { background: linear-gradient(135deg, #F58529, #DD2A7B, #8134AF); }
+
+    .social-tile-text {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .social-tile-title {
+      font-size: 0.88rem;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .social-tile-handle {
+      font-size: 0.78rem;
+      color: var(--text-light);
+      direction: ltr;
+      text-align: right;
+    }
+
+    /* =========================================================================
+       7. CONFIRMATION MODAL
+       ========================================================================= */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.65);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 100;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-card {
+      background: #FFFFFF;
+      width: 100%;
+      max-width: 460px;
+      max-height: 92vh;
+      overflow-y: auto;
+      border-radius: var(--radius-xl);
+      padding: 24px 20px;
+      box-shadow: 0 22px 48px rgba(15, 23, 42, 0.28);
+      text-align: center;
+      animation: popIn 0.2s ease-out;
+    }
+
+    @keyframes popIn {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    .modal-icon {
+      width: 60px;
+      height: 60px;
+      margin: 0 auto 12px;
+      border-radius: 50%;
+      background: #DCFCE7;
+      color: var(--whatsapp);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-title {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .modal-desc {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .modal-ref-pill {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 5px 14px;
+      border-radius: 999px;
+      background: var(--teal-soft);
+      border: 1px solid var(--border-teal);
+      color: var(--teal-darker);
+      font-size: 0.86rem;
+      font-weight: 800;
+    }
+
+    .modal-summary {
+      margin-top: 14px;
+      background: #F8FAFC;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      text-align: right;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.88rem;
+    }
+
+    .summary-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .summary-row span:first-child {
+      color: var(--text-light);
+      flex-shrink: 0;
+    }
+
+    .summary-row span:last-child {
+      font-weight: 700;
+      color: var(--text-main);
+      text-align: left;
+    }
+
+    .modal-actions {
+      margin-top: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .btn-secondary {
+      width: 100%;
+      min-height: 44px;
+      padding: 11px 14px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-subtle);
+      background: #F1F5F9;
+      color: var(--text-main);
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: background-color 0.15s ease;
+    }
+
+    .btn-secondary:hover {
+      background: #E2E8F0;
+    }
+
+    /* =========================================================================
+       8. TOAST NOTIFICATION
+       ========================================================================= */
+    .toast-box {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translate(-50%, 24px);
+      background: #0F172A;
+      color: #FFFFFF;
+      padding: 11px 18px;
+      border-radius: 14px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      box-shadow: 0 10px 26px rgba(15, 23, 42, 0.25);
+      opacity: 0;
+      pointer-events: none;
+      z-index: 150;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+      max-width: 90vw;
+      text-align: center;
+    }
+
+    .toast-box.show {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    /* =========================================================================
+       9. FOOTER
+       ========================================================================= */
+    footer {
+      background: #FFFFFF;
+      border-top: 1px solid var(--border-teal);
+      padding: 26px 16px;
+      text-align: center;
+    }
+
+    .footer-inner {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    .footer-brand {
+      font-weight: 800;
+      font-size: 1rem;
+      color: var(--teal-darker);
+    }
+
+    .footer-sub {
+      font-size: 0.83rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .footer-quick-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    .footer-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: var(--teal-soft);
+      border: 1px solid var(--border-teal);
+      color: var(--teal-darker);
+      font-size: 0.82rem;
+      font-weight: 700;
+      transition: background-color 0.15s ease;
+    }
+
+    .footer-pill:hover {
+      background: var(--border-teal);
+    }
+
+    .footer-copyright {
+      margin-top: 16px;
+      font-size: 0.78rem;
+      color: var(--text-light);
+    }
+
+    /* =========================================================================
+       10. RESPONSIVE BREAKPOINTS (Tablet & Desktop)
+       ========================================================================= */
+    @media (min-width: 640px) {
+      .hero-banner {
+        padding: 32px 28px;
+      }
+
+      .main-clinic-title {
+        font-size: 1.72rem;
+      }
+
+      .hero-quick-actions {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .doctors-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .doctor-select-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .time-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .form-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .form-group.full-width {
+        grid-column: 1 / -1;
+      }
+
+      .copy-actions-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .contact-social-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 820px) {
+      .time-grid {
+        grid-template-columns: repeat(6, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="container">
+
+    <!-- ==================== 1. HERO HEADER SECTION ==================== -->
+    <header class="hero-card">
+      <div class="hero-banner">
+        <div class="hero-top-row">
+          <!-- Custom Inline SVG Logo: Smiling Tooth with "My Smile" & Sparkles -->
+          <div class="logo-wrap" aria-label="شعار عيادة ابتسامتي لطب الأسنان">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M32 13C27 9 16 9 13 18C10 27 13 38 16 48C17.8 54 21 56 23.5 55C26 54 27.5 46 29.5 42C30.4 40.2 31.2 39.5 32 39.5C32.8 39.5 33.6 40.2 34.5 42C36.5 46 38 54 40.5 55C43 56 46.2 54 48 48C51 38 54 27 51 18C48 9 37 9 32 13Z" stroke="#0891B2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="#F0FDFA"/>
+              <!-- Sparkle Top-Right -->
+              <path d="M45.5 13.5L46.8 16.7L50 18L46.8 19.3L45.5 22.5L44.2 19.3L41 18L44.2 16.7L45.5 13.5Z" fill="#0D9488"/>
+              <!-- Subtle Sparkle Left -->
+              <path d="M18.5 16L19.2 17.8L21 18.5L19.2 19.2L18.5 21L17.8 19.2L16 18.5L17.8 17.8L18.5 16Z" fill="#0891B2" opacity="0.8"/>
+              <!-- Brand Text -->
+              <text x="31" y="25.5" text-anchor="middle" fill="#0891B2" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="9">My</text>
+              <text x="32" y="34" text-anchor="middle" fill="#0D9488" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="8.5">Smile</text>
+              <!-- Smile Curve -->
+              <path d="M25 36.5C27.5 38.8 36.5 38.8 39 36.5" stroke="#0891B2" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+
+          <div class="hero-titles">
+            <h1 class="main-clinic-title">العيادة السنية التخصصية | ابتسامتي لطب الأسنان</h1>
+            <p class="brand-subtitle" dir="ltr" style="text-align: right;">My Smile Dental Clinic</p>
+            <p class="brand-tagline">ابتسامتك أولويتنا • Healthy Smiles, Brighter Lives</p>
+          </div>
+        </div>
+
+        <!-- Clickable Location Badge & Updated Working Hours Badge -->
+        <div class="hero-badges">
+          <a href="https://maps.app.goo.gl/MaarQZWrGYKdWFv87?g_st=ic" target="_blank" rel="noopener noreferrer" class="badge" title="افتح موقع العيادة على خرائط جوجل">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            <span>أشرفية صحنايا، دمشق، سوريا</span>
+          </a>
+
+          <span class="badge">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/>
+              <polyline points="12 6 12 12 16 14"/>
+            </svg>
+            <span>السبت - الخميس: 12:00 ظهراً - 10:00 مساءً | الجمعة: عطلة</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- 3 Quick Action Buttons -->
+      <div class="hero-quick-actions">
+        <a href="tel:+963985780189" class="btn-action btn-call">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span>اتصال مباشر</span>
+        </a>
+
+        <a href="https://wa.me/963985780189" target="_blank" rel="noopener noreferrer" class="btn-action btn-wa">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.391c1.469.797 3.125 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.422 1.328-1.984 1.406-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.344-1.766-.656-3.094-1.344-5.109-4.484-5.266-4.688-.156-.203-1.266-1.688-1.266-3.219s.797-2.281 1.078-2.594c.281-.313.625-.391.828-.391s.422.016.609.016c.188 0 .453-.078.703.531.266.641.891 2.188.969 2.344.078.156.141.344.031.547-.109.203-.156.344-.313.516-.156.172-.328.391-.469.531-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.125.688-.078.188-.203.781-.922.984-1.234.203-.313.422-.266.703-.156.281.109 1.797.844 2.109 1 .313.156.516.234.594.359.078.125.078.734-.172 1.438z"/>
+          </svg>
+          <span>واتساب</span>
+        </a>
+
+        <a href="https://maps.app.goo.gl/MaarQZWrGYKdWFv87?g_st=ic" target="_blank" rel="noopener noreferrer" class="btn-action btn-map-outline">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+          <span>موقع العيادة على الخريطة</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- ==================== 2. DOCTORS SECTION (الكادر الطبي) ==================== -->
+    <section aria-label="الكادر الطبي">
+      <h2 class="section-heading">
+        <span class="section-heading-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+            <circle cx="9" cy="7" r="4"/>
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+          </svg>
+        </span>
+        <span>الكادر الطبي</span>
+      </h2>
+
+      <div class="doctors-grid">
+        <article class="doctor-card">
+          <div class="doctor-avatar" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+              <circle cx="12" cy="7" r="4"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="doctor-name">الدكتور محمد أحمد الداغر</h3>
+            <p class="doctor-role">أخصائي في طب الأسنان وجراحتها</p>
+          </div>
+        </article>
+
+        <article class="doctor-card">
+          <div class="doctor-avatar" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+              <circle cx="12" cy="7" r="4"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="doctor-name">الدكتورة هبة عبد الهادي العلي</h3>
+            <p class="doctor-role">أخصائية في طب الأسنان وجراحتها</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== 3. PATIENT BOOKING FORM (5 STEPS) ==================== -->
+    <section id="booking-section" aria-label="حجز موعد">
+      <h2 class="section-heading">
+        <span class="section-heading-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+            <line x1="16" y1="2" x2="16" y2="6"/>
+            <line x1="8" y1="2" x2="8" y2="6"/>
+            <line x1="3" y1="10" x2="21" y2="10"/>
+          </svg>
+        </span>
+        <span>احجز موعدك الآن</span>
+      </h2>
+
+      <form id="booking-form" class="booking-wrapper" novalidate>
+
+        <!-- STEP 1: CHOOSE DOCTOR -->
+        <div class="step-card">
+          <div class="step-header">
+            <div class="step-num">1</div>
+            <div>
+              <h3 class="step-title">اختيار الطبيب</h3>
+              <p class="step-subtitle">اختر الطبيب المفضّل أو أي طبيب متاح</p>
+            </div>
+          </div>
+          <div id="doctor-select-grid" class="doctor-select-grid"></div>
+        </div>
+
+        <!-- STEP 2: CHOOSE SERVICE -->
+        <div class="step-card">
+          <div class="step-header">
+            <div class="step-num">2</div>
+            <div>
+              <h3 class="step-title">اختيار الخدمة</h3>
+              <p class="step-subtitle">حدد المعالجة المطلوبة من خدمات العيادة التخصصية</p>
+            </div>
+          </div>
+          <div id="services-grid" class="services-grid"></div>
+        </div>
+
+        <!-- STEP 3: CHOOSE DATE -->
+        <div class="step-card">
+          <div class="step-header">
+            <div class="step-num">3</div>
+            <div>
+              <h3 class="step-title">اختيار اليوم</h3>
+              <p class="step-subtitle">اختر التاريخ المناسب خلال الـ 14 يوماً القادمة (السبت - الخميس، الجمعة عطلة)</p>
+            </div>
+          </div>
+          <div id="date-strip" class="date-strip"></div>
+        </div>
+
+        <!-- STEP 4: CHOOSE TIME -->
+        <div class="step-card">
+          <div class="step-header">
+            <div class="step-num">4</div>
+            <div>
+              <h3 class="step-title">اختيار الوقت</h3>
+              <p id="selected-date-hint" class="step-subtitle">السبت - الخميس: 12:00 ظهراً - 10:00 مساءً | الجمعة: عطلة</p>
+            </div>
+          </div>
+
+          <div id="today-ended-notice" class="today-ended-notice" role="status">
+            انتهت جميع مواعيد اليوم حسب توقيت سوريا. يرجى اختيار يوم الغد أو يوم آخر من الخطوة السابقة.
+          </div>
+
+          <!-- Afternoon Shift: 12:00 PM - 5:30 PM -->
+          <div class="time-group">
+            <div class="time-group-label">
+              <span>☀️ فترة الظهيرة والعصر</span>
+              <span class="time-group-range">12:00 ظهراً – 5:30 مساءً</span>
+            </div>
+            <div id="time-grid-afternoon" class="time-grid"></div>
+          </div>
+
+          <!-- Evening Shift: 6:00 PM - 9:30 PM -->
+          <div class="time-group">
+            <div class="time-group-label">
+              <span>🌙 الفترة المسائية</span>
+              <span class="time-group-range">6:00 مساءً – 9:30 مساءً</span>
+            </div>
+            <div id="time-grid-evening" class="time-grid"></div>
+          </div>
+        </div>
+
+        <!-- STEP 5: PATIENT INFO & SUBMIT -->
+        <div class="step-card">
+          <div class="step-header">
+            <div class="step-num">5</div>
+            <div>
+              <h3 class="step-title">بيانات المريض</h3>
+              <p class="step-subtitle">أدخل بياناتك لإرسال طلب الحجز مباشرة إلى واتساب العيادة</p>
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="patient-name">الاسم الكامل <span class="req">*</span></label>
+              <input type="text" id="patient-name" class="form-control" placeholder="مثال: طارق محمد العلي" autocomplete="name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="patient-phone">رقم الموبايل <span class="req">*</span></label>
+              <input type="tel" id="patient-phone" class="form-control" dir="ltr" style="text-align: right;" placeholder="09xxxxxxxx" autocomplete="tel" required />
+            </div>
+
+            <div class="form-group full-width">
+              <label for="patient-notes">ملاحظات إضافية (اختياري)</label>
+              <textarea id="patient-notes" class="form-control" placeholder="مثال: ألم في الضرس عند الأكل، أو استفسار حول الزراعة / التقويم..."></textarea>
+            </div>
+          </div>
+
+          <!-- Live Summary Bar -->
+          <div class="live-summary" aria-live="polite">
+            <strong>ملخص حجزك:</strong> <span id="live-summary-text">يرجى إكمال خطوات الحجز أعلاه</span>
+          </div>
+
+          <!-- Inline Validation Error -->
+          <div id="form-error" class="error-banner" role="alert"></div>
+
+          <!-- Submit Button -->
+          <button type="submit" class="btn-submit">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.391c1.469.797 3.125 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.422 1.328-1.984 1.406-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.344-1.766-.656-3.094-1.344-5.109-4.484-5.266-4.688-.156-.203-1.266-1.688-1.266-3.219s.797-2.281 1.078-2.594c.281-.313.625-.391.828-.391s.422.016.609.016c.188 0 .453-.078.703.531.266.641.891 2.188.969 2.344.078.156.141.344.031.547-.109.203-.156.344-.313.516-.156.172-.328.391-.469.531-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.125.688-.078.188-.203.781-.922.984-1.234.203-.313.422-.266.703-.156.281.109 1.797.844 2.109 1 .313.156.516.234.594.359.078.125.078.734-.172 1.438z"/>
+            </svg>
+            <span>تأكيد وإرسال الموعد عبر واتساب</span>
+          </button>
+        </div>
+
+      </form>
+    </section>
+
+    <!-- ==================== 4. DEDICATED LOCATION & CONTACT SECTION ==================== -->
+    <section id="location-section" aria-label="موقع العيادة والتواصل">
+      <h2 class="section-heading">
+        <span class="section-heading-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+        </span>
+        <span>موقع العيادة والتواصل</span>
+      </h2>
+
+      <div class="location-card">
+        <!-- Lightweight Custom SVG Stylized Map Card (No External iframes) -->
+        <a href="https://maps.app.goo.gl/MaarQZWrGYKdWFv87?g_st=ic" target="_blank" rel="noopener noreferrer" class="map-visual-wrap" aria-label="افتح موقع العيادة على خرائط جوجل">
+          <svg class="map-svg" viewBox="0 0 800 260" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="800" height="260" fill="#E6F7F5"/>
+            <rect x="40" y="25" width="130" height="75" rx="14" fill="#D1FAE5" opacity="0.8"/>
+            <rect x="210" y="18" width="160" height="60" rx="14" fill="#E0F2FE" opacity="0.9"/>
+            <rect x="430" y="24" width="140" height="70" rx="14" fill="#CCFBF1" opacity="0.85"/>
+            <rect x="615" y="20" width="145" height="80" rx="14" fill="#D1FAE5" opacity="0.75"/>
+            <rect x="55" y="145" width="150" height="85" rx="14" fill="#E0F2FE" opacity="0.85"/>
+            <rect x="255" y="155" width="135" height="75" rx="14" fill="#CCFBF1" opacity="0.8"/>
+            <rect x="455" y="150" width="160" height="80" rx="14" fill="#E0F2FE" opacity="0.85"/>
+            <rect x="650" y="145" width="120" height="85" rx="14" fill="#CCFBF1" opacity="0.75"/>
+
+            <!-- Streets -->
+            <path d="M0 118 H800" stroke="#FFFFFF" stroke-width="14"/>
+            <path d="M195 0 V260" stroke="#FFFFFF" stroke-width="12"/>
+            <path d="M405 0 V260" stroke="#FFFFFF" stroke-width="16"/>
+            <path d="M605 0 V260" stroke="#FFFFFF" stroke-width="12"/>
+            <path d="M0 198 Q240 165 405 118 T800 72" stroke="#FFFFFF" stroke-width="10" fill="none"/>
+
+            <!-- Route Line -->
+            <path d="M85 210 Q240 175 405 118" stroke="#0891B2" stroke-width="4" stroke-dasharray="8 6" fill="none" opacity="0.65"/>
+            <circle cx="85" cy="210" r="5" fill="#0891B2" opacity="0.7"/>
+          </svg>
+
+          <!-- Centered Pulsing Pin -->
+          <div class="pin-overlay">
+            <div class="pin-beacon">
+              <span class="pin-ring"></span>
+              <span class="pin-circle">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </span>
+            </div>
+            <div class="map-label-pill">
+              <div class="map-label-title">العيادة السنية التخصصية • ابتسامتي لطب الأسنان</div>
+              <div class="map-label-sub">أشرفية صحنايا، دمشق، سوريا</div>
+            </div>
+          </div>
+        </a>
+
+        <!-- Location CTA, Working Hours Info Block, Copy Buttons & Social Links -->
+        <div class="location-body">
+          <a href="https://maps.app.goo.gl/MaarQZWrGYKdWFv87?g_st=ic" target="_blank" rel="noopener noreferrer" class="btn-google-maps">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            <span>افتح الموقع على خرائط جوجل</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+              <polyline points="15 3 21 3 21 9"/>
+              <line x1="10" y1="14" x2="21" y2="3"/>
+            </svg>
+          </a>
+
+          <!-- Working Hours Info Block -->
+          <div class="hours-info-block">
+            <div class="hours-icon-box" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+            </div>
+            <div>
+              <div class="hours-info-title">أوقات الدوام الرسمي</div>
+              <div class="hours-info-value">السبت - الخميس: 12:00 ظهراً – 10:00 مساءً | الجمعة: عطلة</div>
+            </div>
+          </div>
+
+          <!-- Quick Copy Address & Phone -->
+          <div class="copy-actions-grid">
+            <button type="button" class="copy-card-btn" data-copy="أشرفية صحنايا، دمشق، سوريا" data-copy-msg="تم نسخ عنوان العيادة بنجاح">
+              <span class="copy-card-info">
+                <span class="copy-card-label">عنوان العيادة</span>
+                <span class="copy-card-value">أشرفية صحنايا، دمشق، سوريا</span>
+              </span>
+              <span class="copy-badge">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                </svg>
+                <span>نسخ</span>
+              </span>
+            </button>
+
+            <button type="button" class="copy-card-btn" data-copy="0985780189" data-copy-msg="تم نسخ رقم العيادة: 0985 780 189">
+              <span class="copy-card-info">
+                <span class="copy-card-label">رقم الهاتف والواتساب</span>
+                <span class="copy-card-value" dir="ltr" style="text-align: right;">0985 780 189 (+963 985 780 189)</span>
+              </span>
+              <span class="copy-badge">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                </svg>
+                <span>نسخ</span>
+              </span>
+            </button>
+          </div>
+
+          <!-- Direct Social & Contact Buttons -->
+          <div class="contact-social-grid">
+            <a href="tel:+963985780189" class="social-tile">
+              <span class="social-icon-box bg-call" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+              </span>
+              <span class="social-tile-text">
+                <span class="social-tile-title">اتصال مباشر بالعيادة</span>
+                <span class="social-tile-handle">0985 780 189</span>
+              </span>
+            </a>
+
+            <a href="https://wa.me/963985780189" target="_blank" rel="noopener noreferrer" class="social-tile">
+              <span class="social-icon-box bg-wa" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.391c1.469.797 3.125 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.422 1.328-1.984 1.406-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.344-1.766-.656-3.094-1.344-5.109-4.484-5.266-4.688-.156-.203-1.266-1.688-1.266-3.219s.797-2.281 1.078-2.594c.281-.313.625-.391.828-.391s.422.016.609.016c.188 0 .453-.078.703.531.266.641.891 2.188.969 2.344.078.156.141.344.031.547-.109.203-.156.344-.313.516-.156.172-.328.391-.469.531-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.125.688-.078.188-.203.781-.922.984-1.234.203-.313.422-.266.703-.156.281.109 1.797.844 2.109 1 .313.156.516.234.594.359.078.125.078.734-.172 1.438z"/>
+                </svg>
+              </span>
+              <span class="social-tile-text">
+                <span class="social-tile-title">محادثة واتساب فورية</span>
+                <span class="social-tile-handle">+963 985 780 189</span>
+              </span>
+            </a>
+
+            <a href="https://www.facebook.com/m.h.dental.clinic1" target="_blank" rel="noopener noreferrer" class="social-tile">
+              <span class="social-icon-box bg-fb" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/>
+                </svg>
+              </span>
+              <span class="social-tile-text">
+                <span class="social-tile-title">صفحة فيسبوك</span>
+                <span class="social-tile-handle">@m.h.dental.clinic1</span>
+              </span>
+            </a>
+
+            <a href="https://www.instagram.com/m_h_dental_clinic" target="_blank" rel="noopener noreferrer" class="social-tile">
+              <span class="social-icon-box bg-ig" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                </svg>
+              </span>
+              <span class="social-tile-text">
+                <span class="social-tile-title">حساب إنستغرام</span>
+                <span class="social-tile-handle">@m_h_dental_clinic</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== 5. FOOTER ==================== -->
+  <footer>
+    <div class="footer-inner">
+      <p class="footer-brand">العيادة السنية التخصصية | ابتسامتي لطب الأسنان — My Smile Dental Clinic</p>
+      <p class="footer-sub">أشرفية صحنايا، دمشق، سوريا • السبت - الخميس: 12:00 ظهراً - 10:00 مساءً | الجمعة: عطلة</p>
+
+      <div class="footer-quick-links">
+        <a href="tel:+963985780189" class="footer-pill">اتصال مباشر</a>
+        <a href="https://wa.me/963985780189" target="_blank" rel="noopener noreferrer" class="footer-pill">واتساب</a>
+        <a href="https://maps.app.goo.gl/MaarQZWrGYKdWFv87?g_st=ic" target="_blank" rel="noopener noreferrer" class="footer-pill">الموقع على الخريطة</a>
+        <a href="https://www.facebook.com/m.h.dental.clinic1" target="_blank" rel="noopener noreferrer" class="footer-pill">فيسبوك</a>
+        <a href="https://www.instagram.com/m_h_dental_clinic" target="_blank" rel="noopener noreferrer" class="footer-pill">إنستغرام</a>
+      </div>
+
+      <p class="footer-copyright">© <span id="current-year">2026</span> العيادة السنية التخصصية - ابتسامتي لطب الأسنان. جميع الحقوق محفوظة.</p>
+    </div>
+  </footer>
+
+  <!-- ==================== 6. BOOKING CONFIRMATION MODAL ==================== -->
+  <div id="confirmation-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-icon" aria-hidden="true">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="20 6 9 17 4 12"/>
+        </svg>
+      </div>
+      <h3 id="modal-title" class="modal-title">تم تجهيز تفاصيل موعدك بنجاح</h3>
+      <p class="modal-desc">اضغط على زر واتساب أدناه لإرسال تفاصيل الحجز وتأكيد موعدك مباشرة مع العيادة.</p>
+
+      <div class="modal-ref-pill">
+        رقم الحجز: <span id="m-ref" dir="ltr">MS-0000</span>
+      </div>
+
+      <div class="modal-summary">
+        <div class="summary-row"><span>الطبيب:</span><span id="m-doctor"></span></div>
+        <div class="summary-row"><span>الخدمة:</span><span id="m-service"></span></div>
+        <div class="summary-row"><span>التاريخ:</span><span id="m-date"></span></div>
+        <div class="summary-row"><span>الوقت:</span><span id="m-time"></span></div>
+        <div class="summary-row"><span>الاسم:</span><span id="m-name"></span></div>
+        <div class="summary-row"><span>الموبايل:</span><span id="m-phone" dir="ltr"></span></div>
+        <div class="summary-row" id="m-notes-row" style="display: none;"><span>ملاحظات:</span><span id="m-notes"></span></div>
+      </div>
+
+      <div class="modal-actions">
+        <a id="m-whatsapp-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-action btn-wa" style="width: 100%; padding: 14px;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.391c1.469.797 3.125 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.422 1.328-1.984 1.406-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.344-1.766-.656-3.094-1.344-5.109-4.484-5.266-4.688-.156-.203-1.266-1.688-1.266-3.219s.797-2.281 1.078-2.594c.281-.313.625-.391.828-.391s.422.016.609.016c.188 0 .453-.078.703.531.266.641.891 2.188.969 2.344.078.156.141.344.031.547-.109.203-.156.344-.313.516-.156.172-.328.391-.469.531-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.125.688-.078.188-.203.781-.922.984-1.234.203-.313.422-.266.703-.156.281.109 1.797.844 2.109 1 .313.156.516.234.594.359.078.125.078.734-.172 1.438z"/>
+          </svg>
+          <span>تأكيد وإرسال الموعد عبر واتساب</span>
+        </a>
+
+        <a href="https://maps.app.goo.gl/MaarQZWrGYKdWFv87?g_st=ic" target="_blank" rel="noopener noreferrer" class="btn-action btn-map-outline" style="width: 100%;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+          <span>عرض موقع العيادة على خرائط جوجل</span>
+        </a>
+
+        <button type="button" id="m-new-booking" class="btn-secondary">
+          إغلاق / حجز موعد آخر
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Element -->
+  <div id="toast-box" class="toast-box" role="status" aria-live="polite"></div>
+
+  <!-- ==================== 7. VANILLA JAVASCRIPT LOGIC ==================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      // =======================================================================
+      // 1. Clinic Constants & Configuration
+      // =======================================================================
+      const CLINIC = {
+        fullName: 'العيادة السنية التخصصية | ابتسامتي لطب الأسنان (My Smile Dental Clinic)',
+        whatsappNumber: '963985780189',
+        mapsUrl: 'https://maps.app.goo.gl/MaarQZWrGYKdWFv87?g_st=ic',
+        utcOffsetHours: 3 // Syria Standard Time (UTC+3)
+      };
+
+      const DOCTORS = [
+        { id: 'mohammed', name: 'د. محمد أحمد الداغر', subtitle: 'أخصائي في طب الأسنان وجراحتها' },
+        { id: 'heba', name: 'د. هبة عبد الهادي العلي', subtitle: 'أخصائية في طب الأسنان وجراحتها' },
+        { id: 'any', name: 'أي طبيب متاح', subtitle: 'أقرب موعد متاح في العيادة' }
+      ];
+
+      const SERVICES = [
+        { id: 'general', name: 'فحص واستشارة عامة', icon: '🩺' },
+        { id: 'implants', name: 'زرع أسنان', icon: '🔩' },
+        { id: 'ortho', name: 'تقويم أسنان', icon: '😁' },
+        { id: 'veneer', name: 'فينير وتجميل الأسنان', icon: '✨' },
+        { id: 'endo', name: 'معالجة لبية آلية', icon: '🦷' },
+        { id: 'crowns', name: 'تيجان وجسور (خزف - زيركون - E-max)', icon: '👑' },
+        { id: 'scanner', name: 'طبعات رقمية بالماسح الضوئي', icon: '🖥️' },
+        { id: 'fillings', name: 'حشوات ضوئية تجميلية', icon: '💎' },
+        { id: 'surgery', name: 'قلع جراحي', icon: '🏥' },
+        { id: 'pediatric', name: 'طب أسنان الأطفال', icon: '🧸' }
+      ];
+
+      // 30-Minute Time Slots: 12:00 PM to 9:30 PM (Clinic closes at 10:00 PM)
+      const TIME_SLOTS = [
+        { id: '12:00', label: '12:00 ظ', hour24: 12, minute: 0, period: 'afternoon' },
+        { id: '12:30', label: '12:30 م', hour24: 12, minute: 30, period: 'afternoon' },
+        { id: '13:00', label: '1:00 م', hour24: 13, minute: 0, period: 'afternoon' },
+        { id: '13:30', label: '1:30 م', hour24: 13, minute: 30, period: 'afternoon' },
+        { id: '14:00', label: '2:00 م', hour24: 14, minute: 0, period: 'afternoon' },
+        { id: '14:30', label: '2:30 م', hour24: 14, minute: 30, period: 'afternoon' },
+        { id: '15:00', label: '3:00 م', hour24: 15, minute: 0, period: 'afternoon' },
+        { id: '15:30', label: '3:30 م', hour24: 15, minute: 30, period: 'afternoon' },
+        { id: '16:00', label: '4:00 م', hour24: 16, minute: 0, period: 'afternoon' },
+        { id: '16:30', label: '4:30 م', hour24: 16, minute: 30, period: 'afternoon' },
+        { id: '17:00', label: '5:00 م', hour24: 17, minute: 0, period: 'afternoon' },
+        { id: '17:30', label: '5:30 م', hour24: 17, minute: 30, period: 'afternoon' },
+        { id: '18:00', label: '6:00 م', hour24: 18, minute: 0, period: 'evening' },
+        { id: '18:30', label: '6:30 م', hour24: 18, minute: 30, period: 'evening' },
+        { id: '19:00', label: '7:00 م', hour24: 19, minute: 0, period: 'evening' },
+        { id: '19:30', label: '7:30 م', hour24: 19, minute: 30, period: 'evening' },
+        { id: '20:00', label: '8:00 م', hour24: 20, minute: 0, period: 'evening' },
+        { id: '20:30', label: '8:30 م', hour24: 20, minute: 30, period: 'evening' },
+        { id: '21:00', label: '9:00 م', hour24: 21, minute: 0, period: 'evening' },
+        { id: '21:30', label: '9:30 م', hour24: 21, minute: 30, period: 'evening' }
+      ];
+
+      const ARABIC_DAYS = ['الأحد', 'الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'];
+      const ARABIC_MONTHS = [
+        'كانون الثاني', 'شباط', 'آذار', 'نيسان', 'أيار', 'حزيران',
+        'تموز', 'آب', 'أيلول', 'تشرين الأول', 'تشرين الثاني', 'كانون الأول'
+      ];
+
+      // =======================================================================
+      // 2. Syria Time (UTC+3) & Calendar Helpers
+      // =======================================================================
+      function getSyriaNowParts() {
+        const syriaMs = Date.now() + (CLINIC.utcOffsetHours * 60 * 60 * 1000);
+        const d = new Date(syriaMs);
+        return {
+          year: d.getUTCFullYear(),
+          month: d.getUTCMonth(),
+          day: d.getUTCDate(),
+          dayOfWeek: d.getUTCDay(),
+          hours: d.getUTCHours(),
+          minutes: d.getUTCMinutes()
+        };
+      }
+
+      function isSlotPastForToday(slot) {
+        const now = getSyriaNowParts();
+        const nowMinutes = now.hours * 60 + now.minutes;
+        const slotMinutes = slot.hour24 * 60 + slot.minute;
+        return slotMinutes <= nowMinutes;
+      }
+
+      function hasAnyAvailableSlotToday() {
+        return TIME_SLOTS.some(slot => !isSlotPastForToday(slot));
+      }
+
+      function buildUpcomingDays(count) {
+        const now = getSyriaNowParts();
+        const list = [];
+
+        for (let i = 0; i < count; i++) {
+          const d = new Date(Date.UTC(now.year, now.month, now.day + i));
+          const dayIdx = d.getUTCDay(); // 5 === Friday
+          const year = d.getUTCFullYear();
+          const monthIdx = d.getUTCMonth();
+          const dayNum = d.getUTCDate();
+
+          list.push({
+            key: `${year}-${String(monthIdx + 1).padStart(2, '0')}-${String(dayNum).padStart(2, '0')}`,
+            dayName: ARABIC_DAYS[dayIdx],
+            dayNum: dayNum,
+            monthName: ARABIC_MONTHS[monthIdx],
+            year: year,
+            isToday: i === 0,
+            isTomorrow: i === 1,
+            isFriday: dayIdx === 5,
+            fullLabel: `${ARABIC_DAYS[dayIdx]}، ${dayNum} ${ARABIC_MONTHS[monthIdx]} ${year}`
+          });
+        }
+        return list;
+      }
+
+      function generateReferenceCode() {
+        const rand = Math.floor(1000 + Math.random() * 9000);
+        return `MS-${rand}`;
+      }
+
+      // =======================================================================
+      // 3. Application State & DOM References
+      // =======================================================================
+      const upcomingDays = buildUpcomingDays(14);
+
+      let selectedDoctor = DOCTORS[0];
+      let selectedService = SERVICES[0];
+      let selectedDateObj = pickInitialDate();
+      let selectedSlot = null;
+      let toastTimer = null;
+
+      const doctorGrid = document.getElementById('doctor-select-grid');
+      const servicesGrid = document.getElementById('services-grid');
+      const dateStrip = document.getElementById('date-strip');
+      const timeGridAfternoon = document.getElementById('time-grid-afternoon');
+      const timeGridEvening = document.getElementById('time-grid-evening');
+      const selectedDateHint = document.getElementById('selected-date-hint');
+      const todayEndedNotice = document.getElementById('today-ended-notice');
+      const liveSummaryText = document.getElementById('live-summary-text');
+      const formError = document.getElementById('form-error');
+      const bookingForm = document.getElementById('booking-form');
+      const modal = document.getElementById('confirmation-modal');
+      const toastBox = document.getElementById('toast-box');
+
+      // Pick first open day that still has available slots
+      function pickInitialDate() {
+        const todayHasSlots = hasAnyAvailableSlotToday();
+        const bestDay = upcomingDays.find(d => {
+          if (d.isFriday) return false;
+          if (d.isToday && !todayHasSlots) return false;
+          return true;
+        });
+        return bestDay || upcomingDays.find(d => !d.isFriday) || null;
+      }
+
+      // Dynamic Footer Year
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) {
+        yearEl.textContent = getSyriaNowParts().year;
+      }
+
+      // =======================================================================
+      // 4. Toast Notification & Safe Clipboard Copy
+      // =======================================================================
+      function showToast(message) {
+        toastBox.textContent = message;
+        toastBox.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toastBox.classList.remove('show');
+        }, 2600);
+      }
+
+      function copyTextSafely(text, successMsg) {
+        try {
+          const tempInput = document.createElement('textarea');
+          tempInput.value = text;
+          tempInput.setAttribute('readonly', '');
+          tempInput.style.position = 'fixed';
+          tempInput.style.top = '-9999px';
+          tempInput.style.opacity = '0';
+          document.body.appendChild(tempInput);
+          tempInput.select();
+          tempInput.setSelectionRange(0, tempInput.value.length);
+          const copied = document.execCommand('copy');
+          document.body.removeChild(tempInput);
+          if (copied) {
+            showToast(successMsg);
+          } else {
+            showToast('تعذّر النسخ تلقائياً، يرجى النسخ يدوياً');
+          }
+        } catch (err) {
+          showToast('تعذّر النسخ تلقائياً، يرجى النسخ يدوياً');
+        }
+      }
+
+      document.querySelectorAll('.copy-card-btn').forEach(btn => {
+        btn.addEventListener('click', function () {
+          const textToCopy = this.getAttribute('data-copy');
+          const msg = this.getAttribute('data-copy-msg') || 'تم النسخ بنجاح';
+          copyTextSafely(textToCopy, msg);
+        });
+      });
+
+      // =======================================================================
+      // 5. Render Functions
+      // =======================================================================
+      function renderDoctors() {
+        doctorGrid.innerHTML = '';
+        DOCTORS.forEach(doc => {
+          const isSelected = selectedDoctor && selectedDoctor.id === doc.id;
+          const label = document.createElement('label');
+          label.className = 'radio-card' + (isSelected ? ' selected' : '');
+          label.innerHTML = `
+            <input type="radio" name="doctor" value="${doc.id}" ${isSelected ? 'checked' : ''} />
+            <span class="radio-dot" aria-hidden="true"></span>
+            <div>
+              <div class="radio-label-main">${doc.name}</div>
+              <div class="radio-label-sub">${doc.subtitle}</div>
+            </div>
+          `;
+          label.addEventListener('click', () => {
+            selectedDoctor = doc;
+            renderDoctors();
+            updateSummary();
+            hideError();
+          });
+          doctorGrid.appendChild(label);
+        });
+      }
+
+      function renderServices() {
+        servicesGrid.innerHTML = '';
+        SERVICES.forEach(service => {
+          const isSelected = selectedService && selectedService.id === service.id;
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'service-btn' + (isSelected ? ' selected' : '');
+          btn.innerHTML = `
+            <div class="service-icon">${service.icon}</div>
+            <div class="service-name">${service.name}</div>
+            <div class="service-check">${isSelected ? '✓' : ''}</div>
+          `;
+          btn.addEventListener('click', () => {
+            selectedService = service;
+            renderServices();
+            updateSummary();
+            hideError();
+          });
+          servicesGrid.appendChild(btn);
+        });
+      }
+
+      function renderDates() {
+        dateStrip.innerHTML = '';
+        upcomingDays.forEach(day => {
+          const isSelected = selectedDateObj && selectedDateObj.key === day.key;
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'date-btn' + (isSelected ? ' selected' : '');
+          btn.disabled = day.isFriday;
+
+          const topLabel = day.isToday ? 'اليوم' : day.isTomorrow ? 'غداً' : day.dayName;
+          btn.innerHTML = `
+            <span class="date-day">${topLabel}</span>
+            <span class="date-num">${day.dayNum}</span>
+            <span class="date-month">${day.monthName}</span>
+            ${day.isFriday ? '<span class="closed-pill">عطلة</span>' : ''}
+          `;
+
+          if (!day.isFriday) {
+            btn.addEventListener('click', () => {
+              selectedDateObj = day;
+              // Clear selected time if it is past on newly selected today
+              if (selectedSlot && day.isToday && isSlotPastForToday(selectedSlot)) {
+                selectedSlot = null;
+              }
+              renderDates();
+              renderTimes();
+              updateSummary();
+              hideError();
+            });
+          }
+          dateStrip.appendChild(btn);
+        });
+      }
+
+      function createTimeButton(slot, isToday) {
+        const isPast = isToday && isSlotPastForToday(slot);
+        const isSelected = selectedSlot && selectedSlot.id === slot.id && !isPast;
+
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'time-btn' + (isSelected ? ' selected' : '');
+        btn.disabled = isPast;
+        btn.innerHTML = isPast
+          ? `<span>${slot.label}</span><span class="time-btn-sub">فات الوقت</span>`
+          : `<span>${slot.label}</span>`;
+
+        if (!isPast) {
+          btn.addEventListener('click', () => {
+            selectedSlot = slot;
+            renderTimes();
+            updateSummary();
+            hideError();
+          });
+        }
+        return btn;
+      }
+
+      function renderTimes() {
+        timeGridAfternoon.innerHTML = '';
+        timeGridEvening.innerHTML = '';
+
+        const isToday = Boolean(selectedDateObj && selectedDateObj.isToday);
+        let availableCount = 0;
+
+        TIME_SLOTS.forEach(slot => {
+          const isPast = isToday && isSlotPastForToday(slot);
+          if (!isPast) availableCount++;
+
+          const btn = createTimeButton(slot, isToday);
+          if (slot.period === 'afternoon') {
+            timeGridAfternoon.appendChild(btn);
+          } else {
+            timeGridEvening.appendChild(btn);
+          }
+        });
+
+        if (selectedDateObj) {
+          selectedDateHint.textContent = `الأوقات المتاحة ليوم ${selectedDateObj.fullLabel} (الدوام: 12:00 ظهراً - 10:00 مساءً)`;
+        }
+
+        if (isToday && availableCount === 0) {
+          todayEndedNotice.classList.add('visible');
+        } else {
+          todayEndedNotice.classList.remove('visible');
+        }
+      }
+
+      function updateSummary() {
+        const docText = selectedDoctor ? selectedDoctor.name : 'لم يُحدد';
+        const srvText = selectedService ? selectedService.name : 'لم تُحدد';
+        const dateText = selectedDateObj ? selectedDateObj.fullLabel : 'لم يُحدد';
+        const timeText = selectedSlot ? `الساعة ${selectedSlot.label}` : 'يرجى اختيار الوقت';
+        liveSummaryText.textContent = `${docText} • ${srvText} • ${dateText} • ${timeText}`;
+      }
+
+      function showError(msg) {
+        formError.textContent = msg;
+        formError.classList.add('visible');
+        formError.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+
+      function hideError() {
+        formError.classList.remove('visible');
+        formError.textContent = '';
+      }
+
+      // =======================================================================
+      // 6. Booking Form Submission & WhatsApp Message Generation
+      // =======================================================================
+      bookingForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        hideError();
+
+        const nameInput = document.getElementById('patient-name');
+        const phoneInput = document.getElementById('patient-phone');
+        const notesInput = document.getElementById('patient-notes');
+
+        const name = nameInput.value.trim();
+        const phone = phoneInput.value.trim();
+        const notes = notesInput.value.trim();
+
+        if (!selectedDoctor) {
+          return showError('يرجى اختيار الطبيب أولاً.');
+        }
+        if (!selectedService) {
+          return showError('يرجى اختيار الخدمة المطلوبة.');
+        }
+        if (!selectedDateObj) {
+          return showError('يرجى اختيار تاريخ الموعد.');
+        }
+        if (!selectedSlot) {
+          return showError('يرجى اختيار الوقت المناسب من قائمة الأوقات.');
+        }
+        if (selectedDateObj.isToday && isSlotPastForToday(selectedSlot)) {
+          selectedSlot = null;
+          renderTimes();
+          updateSummary();
+          return showError('عذراً، هذا الوقت قد فات. يرجى اختيار وقت آخر متاح.');
+        }
+        if (name.length < 3) {
+          nameInput.focus();
+          return showError('يرجى إدخال الاسم الكامل بشكل صحيح.');
+        }
+        if (phone.replace(/[^\d]/g, '').length < 8) {
+          phoneInput.focus();
+          return showError('يرجى إدخال رقم موبايل صحيح للتواصل.');
+        }
+
+        const refCode = generateReferenceCode();
+
+        const messageLines = [
+          `مرحباً، أرغب بحجز موعد في *${CLINIC.fullName}*`,
+          `——————————————`,
+          `🔖 *رقم الحجز:* ${refCode}`,
+          `👨‍⚕️ *الطبيب:* ${selectedDoctor.name}`,
+          `🦷 *الخدمة:* ${selectedService.name}`,
+          `📅 *التاريخ:* ${selectedDateObj.fullLabel}`,
+          `⏰ *الوقت:* ${selectedSlot.label}`,
+          `👤 *اسم المريض:* ${name}`,
+          `📞 *رقم الموبايل:* ${phone}`
+        ];
+
+        if (notes) {
+          messageLines.push(`📝 *ملاحظات:* ${notes}`);
+        }
+
+        messageLines.push(`——————————————`);
+        messageLines.push(`بانتظار تأكيدكم للموعد، شكراً لكم.`);
+
+        const whatsappUrl = `https://wa.me/${CLINIC.whatsappNumber}?text=${encodeURIComponent(messageLines.join('\n'))}`;
+
+        // Populate Modal Summary
+        document.getElementById('m-ref').textContent = refCode;
+        document.getElementById('m-doctor').textContent = selectedDoctor.name;
+        document.getElementById('m-service').textContent = selectedService.name;
+        document.getElementById('m-date').textContent = selectedDateObj.fullLabel;
+        document.getElementById('m-time').textContent = selectedSlot.label;
+        document.getElementById('m-name').textContent = name;
+        document.getElementById('m-phone').textContent = phone;
+
+        const notesRow = document.getElementById('m-notes-row');
+        if (notes) {
+          document.getElementById('m-notes').textContent = notes;
+          notesRow.style.display = 'flex';
+        } else {
+          notesRow.style.display = 'none';
+        }
+
+        document.getElementById('m-whatsapp-link').href = whatsappUrl;
+        modal.classList.add('open');
+      });
+
+      // Reset & Close Confirmation Modal
+      document.getElementById('m-new-booking').addEventListener('click', function () {
+        modal.classList.remove('open');
+        bookingForm.reset();
+        selectedSlot = null;
+        renderTimes();
+        updateSummary();
+      });
+
+      modal.addEventListener('click', function (e) {
+        if (e.target === modal) {
+          modal.classList.remove('open');
+        }
+      });
+
+      // Initialize UI
+      renderDoctors();
+      renderServices();
+      renderDates();
+      renderTimes();
+      updateSummary();
+    })();
+  </script>
+</body>
+</html>
